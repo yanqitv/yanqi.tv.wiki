@@ -12,7 +12,7 @@ Different with other private tracker communities:
 - You can get the invite code by [applicaiton](https://github.com/yanqitv/yanqi.tv/wiki/Apply-for-Invite-Code), not by donation or registered users' invitations.
 - All resources are organized by their standard English titles in TMDbs, and users are free to edit the information. You can see it after signing up.
 
-I know there's still quite a lot difficulties, but LET'S KEEP GOING ON! 💪
+I know there's still quite a lot difficulties, LET'S KEEP GOING ON! 💪
 
 
 ## Thanks to
