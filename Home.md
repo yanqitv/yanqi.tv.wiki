@@ -9,7 +9,7 @@
 
 Different with other private tracker communities:
 - I don't want to limit users with ratio. I hope people in community could upload videos which are great and worth preserving in their opinions. So you won't waste your time and bandwidth to download or upload things you don't like, it's a win-win.
-- You can get the invite code by application, not by donation or registered users' invitations.
+- You can get the invite code by [applicaiton](https://github.com/yanqitv/yanqi.tv/wiki/Apply-for-Invite-Code), not by donation or registered users' invitations.
 - All resources are organized by their standard English titles in TMDbs, and users are free to edit the information. You can see it after signing up.
 
 I know there's still quite a lot difficulties, but LET'S KEEP GOING ON! 💪
