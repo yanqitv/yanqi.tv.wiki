@@ -1,0 +1,2 @@
+1. Open the website [yanqi.tv](yanqi.tv), click `Copy Peer ID` button on profile card.
+2. Open webtorrent desktop for yanqi.tv (download here). Goto `Preference > Peer ID`, paste peer ID here, then restart the client.
