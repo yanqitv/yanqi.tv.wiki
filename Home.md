@@ -8,7 +8,7 @@
 **YANQI community**，is a well designed video (movies, animes, tv shows etc) sharing community, which purposing on sharing excellent productions with freedom and convenience.
 
 Different with other private tracker communities:
-- I don't want to limit users with ratio. I hope people in community could upload videos which are great and worth preserving in their opinions. So you won't waste your time and bandwidth to download or upload things you don't like, it's a win-win.
+- I don't want to limit users with share ratio. I hope people in community could upload videos which are great and worth preserving in their opinions. So you won't waste your time and bandwidth to download or upload things you don't like, it's a win-win.
 - You can get the invite code by [applicaiton](https://github.com/yanqitv/yanqi.tv/wiki/Apply-for-Invite-Code), not by donation or registered users' invitations.
 - All resources are organized by their standard English titles in TMDbs, and users are free to edit the information. You can see it after signing up.
 
