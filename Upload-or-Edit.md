@@ -20,3 +20,7 @@ Click **+** button on navigation bar，upload cover(required), and fill out titl
 
 ## Edit
 Click the edit button on the right side of the video page, the rules are same as *Upload* rules.
+
+## FAQ
+Q: What video can/should I upload?
+A: NO PORNS and POLITICS. I hope the video you upload is good and worth preserving in your opinion.
