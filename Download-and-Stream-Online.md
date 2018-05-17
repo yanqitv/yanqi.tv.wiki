@@ -2,7 +2,7 @@
 First check if your webtorrent desktop client is authenticated. Just copy the magnet link and paste it to client.
 
 ## Stream online FAQ
-Q: Why it takes long time for playlist coming out when streaming online ? <br/>
+Q: Why it takes long time sometimes for playlist coming out when streaming online ? <br/>
 A: [Webtorrent](http://webtorrent.io/) is based on websocket protol，connection between peers could be unstable when your network is bad or under NAT.
 
 Q: Which video format is supported for online streaming ? <br/>
