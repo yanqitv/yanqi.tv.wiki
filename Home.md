@@ -14,6 +14,8 @@ Different with other private tracker communities:
 
 I know there's still a lot of difficulties, LET'S KEEP GOING! 💪
 
+Join Telegram Group for discussion: https://t.me/joinchat/HWHhwxHwvAcnRLwKYFLvfA
+
 
 ## Thanks to
 - [WebTorrent](https://webtorrent.io/)
